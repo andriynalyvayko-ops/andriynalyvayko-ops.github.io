@@ -90,6 +90,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 </style>
 
 <style>
+#hdr-spacer{display:none}
+body.stuck #hdr-spacer{display:block}
+body.stuck header{position:fixed;top:0;left:0;right:0;z-index:95;max-width:none;margin:0;
+ padding-left:max(16px,calc((100vw - 1400px)/2 + 24px));padding-right:max(16px,calc((100vw - 1400px)/2 + 24px));
+ background:#10261E;color:#FFFFFF;border-radius:0 0 22px 22px;box-shadow:0 10px 30px rgba(8,22,16,.28);
+ box-sizing:border-box;animation:hdrin .18s ease}
+@keyframes hdrin{from{transform:translateY(-100%)}to{transform:none}}
+body.stuck #mega{position:fixed;top:72px;left:0;right:0;z-index:94}
+body.stuck #mnavwrap{position:fixed;top:72px;left:0;right:0;z-index:94}
+</style>
+
+<style>
 @media (max-width:860px){
  [data-rwd="1"]{grid-template-columns:1fr !important}
  [data-toc="1"]{display:none !important}
@@ -215,7 +227,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 
 <section id="trust" aria-labelledby="trust-title" style="max-width: 1400px; margin: 0 auto; padding: clamp(40px, 4.5vw, 64px) clamp(8px, 1vw, 16px) 0">
 <span style="display: inline-flex; margin: 0 0 14px; padding: 6px 16px; border-radius: 999px; background: #2E7D4F; font-size: 13px; color: #FFFFFF">Why us</span><h2 id="trust-title" style="margin: 0 0 48px; font-weight: 400; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em">Why teams pick us<br><span style="color: #2E7D4F">as their AI consulting partner</span></h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 16px"><div style="background: #FFFFFF; border: 1px solid #E2DED2; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px; min-height: 240px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: #2E7D4F">01</span><h3 style="margin: 0; font-weight: 600; font-size: 22px; line-height: 1.2; color: #1F5C39">You keep the IP</h3><p style="margin: 0; font-size: 16px; color: #4C5A53">Code, prompts, dashboards and playbooks we build belong to you.</p><p style="margin: auto 0 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: #2E7D4F">Signed: IP assignment</p></div><div style="background: #FFFFFF; border: 1px solid #E2DED2; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px; min-height: 240px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: #2E7D4F">02</span><h3 style="margin: 0; font-weight: 600; font-size: 22px; line-height: 1.2; color: #1F5C39">Human approval gates</h3><p style="margin: 0; font-size: 16px; color: #4C5A53">A named person approves anything AI-made before it reaches production.</p><p style="margin: auto 0 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: #2E7D4F">Tracked: who approved what</p></div><div style="background: #FFFFFF; border: 1px solid #E2DED2; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px; min-height: 240px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: #2E7D4F">03</span><h3 style="margin: 0; font-weight: 600; font-size: 22px; line-height: 1.2; color: #1F5C39">Vendor-neutral</h3><p style="margin: 0; font-size: 16px; color: #4C5A53">No reseller deals. We suggest a tool change only when your numbers support it.</p><p style="margin: auto 0 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: #2E7D4F">Tracked: your own numbers</p></div><div style="background: #FFFFFF; border: 1px solid #E2DED2; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px; min-height: 240px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: #2E7D4F">04</span><h3 style="margin: 0; font-weight: 600; font-size: 22px; line-height: 1.2; color: #1F5C39">NDA and DPA first</h3><p style="margin: 0; font-size: 16px; color: #4C5A53">Signed before we see a single ticket or line of code.</p><p style="margin: auto 0 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: #2E7D4F">Signed: NDA and DPA</p></div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 16px"><div style="background: #FFFFFF; border: 1px solid #E2DED2; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: #2E7D4F">01</span><h3 style="margin: 0; font-weight: 600; font-size: 22px; line-height: 1.2; color: #1F5C39">You keep the IP</h3><p style="margin: 0; font-size: 16px; color: #4C5A53">Code, prompts, dashboards and playbooks we build belong to you.</p></div><div style="background: #FFFFFF; border: 1px solid #E2DED2; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: #2E7D4F">02</span><h3 style="margin: 0; font-weight: 600; font-size: 22px; line-height: 1.2; color: #1F5C39">Human approval gates</h3><p style="margin: 0; font-size: 16px; color: #4C5A53">A named person approves anything AI-made before it reaches production.</p></div><div style="background: #FFFFFF; border: 1px solid #E2DED2; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: #2E7D4F">03</span><h3 style="margin: 0; font-weight: 600; font-size: 22px; line-height: 1.2; color: #1F5C39">Vendor-neutral</h3><p style="margin: 0; font-size: 16px; color: #4C5A53">No reseller deals. We suggest a tool change only when your numbers support it.</p></div><div style="background: #FFFFFF; border: 1px solid #E2DED2; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: #2E7D4F">04</span><h3 style="margin: 0; font-weight: 600; font-size: 22px; line-height: 1.2; color: #1F5C39">NDA and DPA first</h3><p style="margin: 0; font-size: 16px; color: #4C5A53">Signed before we see a single ticket or line of code.</p></div></div>
 <div style="margin-top: 64px">
 <span style="display: inline-flex; margin: 0 0 14px; padding: 6px 16px; border-radius: 999px; background: #2E7D4F; font-size: 13px; color: #FFFFFF">Free tools</span><h2 id="tools-title" style="max-width: 1400px; margin: 0 auto 32px; padding: 0; font-weight: 400; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em">Check where you stand<br><span style="color: #2E7D4F">before you talk to anyone</span></h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px">
@@ -333,10 +345,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 <div style="background: transparent; border-radius: 28px; padding: clamp(32px, 4vw, 56px) clamp(24px, 3vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 28px 40px; align-items: start">
 <div style="display: flex; flex-direction: column; gap: 14px">
 <h2 style="margin: 0; font-weight: 400; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.1; letter-spacing: -0.02em">Contact us</h2>
-<p style="margin: 0; font-size: 17px; color: #C9F24D">A 30-minute call, free and without slides. Three questions: what you run with AI today, what hurts, what is next.</p>
-<p style="margin: 0; font-size: 15px; color: #A9BDB3">We reply within one working day. NDA before we see anything.</p>
+<p style="margin: 0; font-size: 17px; color: #C9F24D">A 30-minute call, free and without slides. Three questions: what you run with AI today, what hurts, what is next.</p><a data-book href="https://calendly.com/contact-adoptum/30min" style="align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border-radius: 999px; background: #B8F06A; color: #10261E; font-weight: 600; font-size: 15px; text-decoration: none">Book a 30-minute call</a>
+<p style="margin: 0; font-size: 15px; color: #A9BDB3">NDA before we see anything.</p>
 </div>
-<form aria-label="Contact us" style="display: flex; flex-direction: column; gap: 12px"><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Name<input type="text" name="name" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Work email<input type="email" name="email" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Company<input type="text" name="company" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><button type="submit" style="min-height: 50px; margin-top: 4px; border: none; border-radius: 999px; background: #B8F06A; color: #10261E; font-family: inherit; font-weight: 600; font-size: 15px; cursor: pointer">Book a 30-minute call</button><p style="margin: 0; font-size: 13px; color: #A9BDB3">Or write to hello@adoptum.ai</p></form>
+<form aria-label="Contact us" style="display: flex; flex-direction: column; gap: 12px"><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Name<input type="text" name="name" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Work email<input type="email" name="email" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Company<input type="text" name="company" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><button type="submit" style="min-height: 50px; margin-top: 4px; border: 1px solid rgba(255, 255, 255, 0.55); border-radius: 999px; background: transparent; color: #FFFFFF; font-family: inherit; font-weight: 600; font-size: 15px; cursor: pointer">Send message</button><p style="margin: 0; font-size: 13px; color: #A9BDB3">We reply within one working day. Or write to hello@adoptum.ai</p></form>
 </div>
 </div>
 <div style="max-width: 1400px; margin: 28px auto 0; padding: 18px clamp(8px, 3vw, 24px) 0; border-top: 1px solid rgba(255, 255, 255, 0.12); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: #ffffff">
@@ -400,6 +412,23 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 
 <script>
 (function(){
+ var h=document.querySelector('header'); if(!h) return;
+ var sp=document.createElement('div'); sp.id='hdr-spacer';
+ h.parentNode.insertBefore(sp,h);
+ var on=false;
+ function set(){
+  var y=window.pageYOffset||document.documentElement.scrollTop||0;
+  var want=y>120;
+  if(want===on) return;
+  if(want){ sp.style.height=h.offsetHeight+'px'; }
+  on=want; document.body.classList.toggle('stuck',on);
+ }
+ window.addEventListener('scroll',set,{passive:true}); set();
+})();
+</script>
+
+<script>
+(function(){
  var ENDPOINT='';  // set this once the site has a backend
  var f=document.getElementById('callback'); if(!f) return;
  var btn=document.getElementById('cb-code-btn'), list=document.getElementById('cb-list'),
@@ -443,7 +472,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 
 <script>
 (function(){
- var btn=document.getElementById('book-cta'); if(!btn) return;
+ var btns=document.querySelectorAll('#book-cta,[data-book]'); if(!btns.length) return; var btn=btns[0];
  var url=btn.getAttribute('href'), state=0; // 0 idle, 1 loading, 2 ready
  var queued=false;
  function popup(){ if(window.Calendly){window.Calendly.initPopupWidget({url:url});} else {window.location.href=url;} }
@@ -461,7 +490,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
   s.onerror=function(){ state=0; if(queued){queued=false; window.location.href=url;} };
   document.head.appendChild(s);
  }
- btn.addEventListener('click',function(e){ e.preventDefault(); load(popup); });
+ Array.prototype.forEach.call(btns,function(b){ b.addEventListener('click',function(e){ e.preventDefault(); load(popup); }); });
  if('IntersectionObserver' in window){
   var io=new IntersectionObserver(function(en){
    en.forEach(function(x){ if(x.isIntersecting){ load(null); io.disconnect(); } });

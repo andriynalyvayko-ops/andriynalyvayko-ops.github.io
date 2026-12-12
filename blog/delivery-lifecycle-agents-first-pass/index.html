@@ -54,6 +54,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 </style>
 
 <style>
+#hdr-spacer{display:none}
+body.stuck #hdr-spacer{display:block}
+body.stuck header{position:fixed;top:0;left:0;right:0;z-index:95;max-width:none;margin:0;
+ padding-left:max(16px,calc((100vw - 1400px)/2 + 24px));padding-right:max(16px,calc((100vw - 1400px)/2 + 24px));
+ background:#10261E;color:#FFFFFF;border-radius:0 0 22px 22px;box-shadow:0 10px 30px rgba(8,22,16,.28);
+ box-sizing:border-box;animation:hdrin .18s ease}
+@keyframes hdrin{from{transform:translateY(-100%)}to{transform:none}}
+body.stuck #mega{position:fixed;top:72px;left:0;right:0;z-index:94}
+body.stuck #mnavwrap{position:fixed;top:72px;left:0;right:0;z-index:94}
+</style>
+
+<style>
 @media (max-width:860px){
  [data-rwd="1"]{grid-template-columns:1fr !important}
  [data-toc="1"]{display:none !important}
@@ -87,10 +99,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 <div style="background: transparent; border-radius: 28px; padding: clamp(32px, 4vw, 56px) clamp(24px, 3vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 28px 40px; align-items: start">
 <div style="display: flex; flex-direction: column; gap: 14px">
 <h2 style="margin: 0; font-weight: 400; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.1; letter-spacing: -0.02em">Contact us</h2>
-<p style="margin: 0; font-size: 17px; color: #C9F24D">A 30-minute call, free and without slides. Three questions: what you run with AI today, what hurts, what is next.</p>
-<p style="margin: 0; font-size: 15px; color: #A9BDB3">We reply within one working day. NDA before we see anything.</p>
+<p style="margin: 0; font-size: 17px; color: #C9F24D">A 30-minute call, free and without slides. Three questions: what you run with AI today, what hurts, what is next.</p><a data-book href="https://calendly.com/contact-adoptum/30min" style="align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border-radius: 999px; background: #B8F06A; color: #10261E; font-weight: 600; font-size: 15px; text-decoration: none">Book a 30-minute call</a>
+<p style="margin: 0; font-size: 15px; color: #A9BDB3">NDA before we see anything.</p>
 </div>
-<form aria-label="Contact us" style="display: flex; flex-direction: column; gap: 12px"><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Name<input type="text" name="name" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Work email<input type="email" name="email" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Company<input type="text" name="company" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Engineers in the company<input type="text" name="engineers" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><button type="submit" style="min-height: 50px; margin-top: 4px; border: none; border-radius: 999px; background: #B8F06A; color: #10261E; font-family: inherit; font-weight: 600; font-size: 15px; cursor: pointer">Book a 30-minute call</button><p style="margin: 0; font-size: 13px; color: #A9BDB3">Or write to hello@adoptum.ai</p></form>
+<form aria-label="Contact us" style="display: flex; flex-direction: column; gap: 12px"><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Name<input type="text" name="name" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Work email<input type="email" name="email" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Company<input type="text" name="company" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #D2DED7">Engineers in the company<input type="text" name="engineers" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #FFFFFF; font-family: inherit; font-size: 16px"></label><button type="submit" style="min-height: 50px; margin-top: 4px; border: 1px solid rgba(255, 255, 255, 0.55); border-radius: 999px; background: transparent; color: #FFFFFF; font-family: inherit; font-weight: 600; font-size: 15px; cursor: pointer">Send message</button><p style="margin: 0; font-size: 13px; color: #A9BDB3">We reply within one working day. Or write to hello@adoptum.ai</p></form>
 </div>
 </div>
 <div style="max-width: 1400px; margin: 0 auto; padding: 56px clamp(8px, 3vw, 24px) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px">
@@ -159,7 +171,24 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 
 <script>
 (function(){
- var btn=document.getElementById('book-cta'); if(!btn) return;
+ var h=document.querySelector('header'); if(!h) return;
+ var sp=document.createElement('div'); sp.id='hdr-spacer';
+ h.parentNode.insertBefore(sp,h);
+ var on=false;
+ function set(){
+  var y=window.pageYOffset||document.documentElement.scrollTop||0;
+  var want=y>120;
+  if(want===on) return;
+  if(want){ sp.style.height=h.offsetHeight+'px'; }
+  on=want; document.body.classList.toggle('stuck',on);
+ }
+ window.addEventListener('scroll',set,{passive:true}); set();
+})();
+</script>
+
+<script>
+(function(){
+ var btns=document.querySelectorAll('#book-cta,[data-book]'); if(!btns.length) return; var btn=btns[0];
  var url=btn.getAttribute('href'), state=0; // 0 idle, 1 loading, 2 ready
  var queued=false;
  function popup(){ if(window.Calendly){window.Calendly.initPopupWidget({url:url});} else {window.location.href=url;} }
@@ -177,7 +206,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
   s.onerror=function(){ state=0; if(queued){queued=false; window.location.href=url;} };
   document.head.appendChild(s);
  }
- btn.addEventListener('click',function(e){ e.preventDefault(); load(popup); });
+ Array.prototype.forEach.call(btns,function(b){ b.addEventListener('click',function(e){ e.preventDefault(); load(popup); }); });
  if('IntersectionObserver' in window){
   var io=new IntersectionObserver(function(en){
    en.forEach(function(x){ if(x.isIntersecting){ load(null); io.disconnect(); } });
